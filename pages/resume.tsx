@@ -30,7 +30,7 @@ export default function Resume() {
         <meta name="description" content={`Résumé of ${site.name}, ${site.role} in the ${site.location}.`} />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="canonical" href={`${site.url}/resume`} />
-        <style>{"@page { size: A4; margin: 14mm; } @media print { body { background: #fff !important; } }"}</style>
+        <style>{"@page { size: A4; margin: 0; } @media print { body { background: #fff !important; } }"}</style>
       </Head>
 
       <div className="mx-auto mb-4 flex max-w-[210mm] justify-between gap-3 print:hidden">
@@ -42,7 +42,7 @@ export default function Resume() {
         </button>
       </div>
 
-      <main className="mx-auto max-w-[210mm] bg-white p-6 text-[0.8rem] leading-[1.5] shadow-[0_18px_40px_-20px_rgba(13,27,42,0.45)] sm:p-12 print:max-w-none print:p-0 print:shadow-none">
+      <main className="mx-auto max-w-[210mm] bg-white p-6 text-[0.8rem] leading-[1.5] shadow-[0_18px_40px_-20px_rgba(13,27,42,0.45)] sm:p-12 print:max-w-none print:p-[14mm] print:shadow-none print:[box-decoration-break:clone]">
         <header>
           <h1 className="font-display text-3xl font-extrabold tracking-tight [font-stretch:115%]">{site.name}</h1>
           <p className="mt-1 text-sm font-semibold text-cobalt-deep">{site.role}</p>
